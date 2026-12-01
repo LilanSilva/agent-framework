@@ -1,4 +1,4 @@
-# SmartSphere.GenAgent — Multi-Agent Platform
+# GenAgent — Multi-Agent Platform
 
 Enterprise-grade multi-agent AI platform for handling real-time customer interactions across phone, web chat, WhatsApp, and SMS through configurable AI agents.
 
